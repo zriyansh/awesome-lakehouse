@@ -179,6 +179,7 @@ Explore trending repositories and libraries in the lakehouse ecosystem:
 - [Airbyte](https://github.com/airbytehq/airbyte) - Data integration platform.
 - [Amundsen](https://github.com/amundsen-io/amundsen) - Data discovery and metadata engine.
 - [DataHub](https://github.com/datahub-project/datahub) - Metadata platform for the modern data stack.
+- [Limnos](https://github.com/naaico-tech/limnos) - Self-hosted lakehouse on DuckDB and DuckLake with an Arrow Flight SQL gateway and scheduled dbt runs.
 
 ### 4. Comparison Tables
 
